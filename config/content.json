@@ -1,0 +1,131 @@
+{
+  "_catatan": "Konten teks yang sering berubah. photo: path gambar di assets/img/team/ atau null.",
+  "temperature": {
+    "_catatan": "endpoint: URL JSON yang mengembalikan suhu (mis. endpoint Node-RED /api/suhu). field: nama properti angka suhunya. null = tampil --°C.",
+    "endpoint": null,
+    "field": "temperature",
+    "refreshMinutes": 5,
+    "label": "BANDUNG"
+  },
+  "contacts": [
+    {
+      "label": "On-call maintenance",
+      "value": "Ext. [xxxx]"
+    },
+    {
+      "label": "Admin portal",
+      "value": "Ext. [xxxx]"
+    },
+    {
+      "label": "Jam layanan",
+      "value": "[Jam layanan]"
+    }
+  ],
+  "team": [
+    {
+      "name": "[Nama personel 1]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 2]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 3]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 4]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 5]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 6]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 7]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 8]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 9]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 10]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 11]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 12]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 13]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 14]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    },
+    {
+      "name": "[Nama personel 15]",
+      "role": "[Jabatan]",
+      "area": "[Area tanggung jawab]",
+      "bio": "[Bio singkat 1–2 kalimat]",
+      "photo": null
+    }
+  ]
+}

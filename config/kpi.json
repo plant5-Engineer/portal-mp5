@@ -1,0 +1,8 @@
+{
+  "_catatan": "Diisi manual. status: 'ok' (sesuai target), 'warn' (perlu perhatian), 'stale' (data belum diperbarui). value null = tampil [xx].",
+  "items": [
+    { "label": "PM compliance", "formula": "Realisasi PM / total PM terjadwal", "value": null, "unit": "%", "status": "ok", "period": "[bulan]", "updated": "[tanggal]" },
+    { "label": "Penyelesaian tiket CM", "formula": "Tiket selesai / total tiket", "value": null, "unit": "%", "status": "warn", "period": "[bulan]", "updated": "[tanggal]" },
+    { "label": "Utility Delivery (WTP)", "formula": "Metrik layanan WTP [definisi menyusul]", "value": null, "unit": "", "status": "stale", "period": "[bulan]", "updated": "[tanggal]" }
+  ]
+}

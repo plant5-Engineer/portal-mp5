@@ -1,0 +1,16 @@
+{
+  "_catatan": "Registry aplikasi. 'menu' tampil di dropdown Layanan pada navbar. 'orbit' adalah 6 kartu berputar di halaman pembuka. Ganti url dummy (*.mp5.internal) dengan alamat asli.",
+  "menu": [
+    { "code": "WTP", "name": "Realtime Monitoring WTP", "sub": "Water Treatment Plant", "url": "http://10.234.85.20:1880/login" },
+    { "code": "CM",  "name": "CMMS", "sub": "Computerized Maintenance Management System", "url": "http://cmms.mp5.internal" },
+    { "code": "CH",  "name": "Chiller Realtime Monitoring", "sub": "Monitoring chiller", "url": "http://chiller-monitoring.mp5.internal" }
+  ],
+  "orbit": [
+    { "code": "WTP", "name": "WTP", "sub": "Realtime Monitoring", "url": "http://10.234.85.20:1880/login", "external": true, "image": "assets/img/app-wtp.jpg" },
+    { "code": "CM",  "name": "CMMS", "sub": "Computerized Maintenance Management System", "url": "http://cmms.mp5.internal", "external": true, "image": "assets/img/app-cmms.jpg" },
+    { "code": "CH",  "name": "Chiller", "sub": "Realtime Monitoring", "url": "http://chiller-monitoring.mp5.internal", "external": true, "image": "assets/img/app-chiller.jpg" },
+    { "code": "PF",  "name": "Performance", "sub": "KPI PM & CM", "url": "#kpi", "external": false, "image": "assets/img/card-performance.jpg" },
+    { "code": "OT",  "name": "Our Teams", "sub": "Kenali tim MP5", "url": "#tim", "external": false, "image": "assets/img/card-teams.jpg" },
+    { "code": "CU",  "name": "Contact Us", "sub": "Hubungi kami", "url": "#kontak", "external": false, "image": "assets/img/card-contact.jpg" }
+  ]
+}
