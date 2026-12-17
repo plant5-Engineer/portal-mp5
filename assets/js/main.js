@@ -40,13 +40,18 @@
   function initTemperature(cfg) {
     if (!cfg) return;
     if (cfg.label) $('[data-temp-label]').textContent = cfg.label;
+    if (cfg.attribution) {
+      var credit = $('[data-credit]');
+      var link = el('a', { href: cfg.attributionUrl || '#', target: '_blank', rel: 'noopener', text: cfg.attribution });
+      credit.appendChild(link);
+    }
     var wrap = $('[data-temp-wrap]');
     if (!cfg.endpoint) { wrap.title = 'Sumber data suhu belum diatur (config/content.json)'; return; }
     var load = function () {
       fetch(cfg.endpoint, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
         var v = cfg.field ? String(cfg.field).split('.').reduce(function (o, k) { return o == null ? o : o[k]; }, j) : j;
         v = Number(v);
-        if (isFinite(v)) { $('[data-temp]').textContent = Math.round(v) + '°C'; wrap.title = 'Diperbarui ' + fmtTime.format(new Date()); }
+        if (isFinite(v)) { $('[data-temp]').textContent = Math.round(v) + '°C'; wrap.title = 'Suhu udara Bandung, diperbarui ' + fmtTime.format(new Date()) + (cfg.attribution ? ' · ' + cfg.attribution : ''); }
       }).catch(function () { $('[data-temp]').textContent = '--°C'; wrap.title = 'Data suhu tidak dapat dibaca'; });
     };
     load();

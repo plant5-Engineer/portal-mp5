@@ -1,11 +1,13 @@
 {
   "_catatan": "Konten teks yang sering berubah. photo: path gambar di assets/img/team/ atau null.",
   "temperature": {
-    "_catatan": "endpoint: URL JSON yang mengembalikan suhu (mis. endpoint Node-RED /api/suhu). field: nama properti angka suhunya. null = tampil --°C.",
-    "endpoint": null,
-    "field": "temperature",
-    "refreshMinutes": 5,
-    "label": "BANDUNG"
+    "_catatan": "endpoint: URL JSON suhu. field: path ke angka suhu (titik untuk tingkat, angka untuk indeks array). Default: MET Norway Locationforecast (gratis, tanpa API key, lisensi CC BY 4.0, wajib mencantumkan atribusi). Koordinat maks 4 desimal. Browser pengguna perlu akses internet ke api.met.no.",
+    "endpoint": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=-6.9175&lon=107.6191",
+    "field": "properties.timeseries.0.data.instant.details.air_temperature",
+    "refreshMinutes": 15,
+    "label": "BANDUNG",
+    "attribution": "Data suhu: MET Norway (CC BY 4.0)",
+    "attributionUrl": "https://api.met.no/doc/License"
   },
   "contacts": [
     {

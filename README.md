@@ -55,13 +55,15 @@ server {
 | Suhu | `config/content.json` → `temperature` | `endpoint`: URL JSON yang mengembalikan suhu (mis. endpoint Node-RED), `field`: nama properti angkanya (boleh bertingkat, mis. `data.temp`). `null` = tampil `--°C`. |
 | Warna tema | `assets/css/styles.css` → `:root` | Ubah `--glow-a`, `--glow-b`, dan `--accent` (beserta versi `-rgb`-nya). |
 
-Contoh endpoint suhu di Node-RED: buat node `http in` (GET `/api/suhu`), lalu `function` yang mengisi `msg.payload = { temperature: <nilai sensor> }`, lalu `http response`. Jika portal dan Node-RED berbeda host/port, tambahkan header `Access-Control-Allow-Origin` pada respons.
+**Suhu default** memakai [MET Norway Locationforecast](https://api.met.no/) (gratis, tanpa API key, lisensi CC BY 4.0). Atribusi tampil otomatis di footer dan wajib dipertahankan. Komputer pengguna perlu bisa mengakses `api.met.no`; jika tidak, kapsul suhu tampil `--°C`. Data ini adalah suhu udara model cuaca untuk titik koordinat Bandung, bukan suhu terukur di pabrik.
+
+Alternatif tanpa internet, endpoint suhu di Node-RED: buat node `http in` (GET `/api/suhu`), lalu `function` yang mengisi `msg.payload = { temperature: <nilai sensor> }`, lalu `http response`. Jika portal dan Node-RED berbeda host/port, tambahkan header `Access-Control-Allow-Origin` pada respons.
 
 ## Catatan terbuka
 
 - **Warna & brand (OPEN-07):** palet cyan/ungu masih belum memakai warna resmi Bio Farma.
 - **Definisi KPI (OPEN-10)** dan **isi Our Services (OPEN-11)** masih placeholder.
-- **Alamat CMMS dan Chiller** masih dummy.
+- **Alamat CMMS dan Chiller, nilai KPI, data tim, dan kontak** masih dummy (on hold).
 - **Logo BUMN** belum ada filenya.
 - **Gambar:** foto layanan (PM, CM, Utility) berasal dari Unsplash (lisensi Unsplash). Sebagian gambar kartu orbit disediakan pemilik proyek; pastikan lisensinya sebelum dipakai di luar lingkungan internal.
 - **Aksesibilitas:** carousel orbit, carousel tim, dan strip logo bergerak otomatis tanpa tombol jeda (berhenti saat di-hover dan saat pengaturan "kurangi gerakan" aktif). Ini belum memenuhi WCAG 2.2.2.
